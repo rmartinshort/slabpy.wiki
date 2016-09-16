@@ -32,7 +32,7 @@ Replacing the path definition with the path to grd2vtk/bin and grd2vtk/scripts
 Open Tools.py and set the variables 'becker_data_directory' and 'topofile' to the backer tomography directory and gebco_08.nc files within DATASETS, e.g.
 
 becker_data_directory = '/Users/rmartinshort/Documents/Berkeley/CIDER/plotting_code/DATASETS/Becker_Tomo_Datasets/Tomo_datasets'
-topofile = '/Users/rmartinshort/Documents/Berkeley/CIDER/plotting_code/DATASETS/Bathy'
+topofile = '/Users/rmartinshort/Documents/Berkeley/CIDER/plotting_code/DATASETS/Bathy/gebco_08.nc'
 
 You'll need to do the same in 'generate_slab1.0_azimuths.py' if you want to use this code (but this is not required for the slicing GUI to work)'
 
@@ -40,7 +40,9 @@ Also set the slabdir variable in 'read_slab1.py', for example:
 slabdir='/Users/rmartinshort/Documents/Berkeley/CIDER/plotting_code/DATASETS/data/slab1.0/'
 
 And variable self.faults in Mapper.py e.g:
-self.faults = read_faults('slabdir=/Users/rmartinshort/Documents/Berkeley/CIDER/plotting_code/DATASETS/data/plates.xy')
+self.faults = read_faults('/Users/rmartinshort/Documents/Berkeley/CIDER/plotting_code/DATASETS/data/plates.xy')
 
 This is hardly ideal and could easily be improved
+
+
 
