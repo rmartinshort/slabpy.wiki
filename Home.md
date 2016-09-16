@@ -22,7 +22,7 @@ Go to slabpy/grd2vtk and type make. This will compile the codes needed for use t
 
 add the following two lines to your .bashrc or .bash_profile 
 
-#grd2vtk codes (for tomography plotting program)
+## grd2vtk codes (for tomography plotting program)
 export PATH="/Volumes/TOSHIBA EXT/Workshops/CIDER_2016/Slab_group2/software/grd2vtk/bin:$PATH"
 export PATH="/Volumes/TOSHIBA EXT/Workshops/CIDER_2016/Slab_group2/software/grd2vtk/scripts:$PATH"
  
